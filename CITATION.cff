@@ -1,0 +1,11 @@
+## Citation
+If you find this work useful, please cite it as:
+
+@misc{sze2026affine,
+  author = {Sze, Tak Heung},
+  title = {Affine Observables, Mode Collapse, and Arithmetic Rigidity in Low-Dimensional Linear Discrete Dynamical Systems},
+  year = {2026},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.18270211},
+  url = {https://doi.org/10.5281/zenodo.18270211}
+}
